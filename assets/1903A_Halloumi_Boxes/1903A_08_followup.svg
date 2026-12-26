@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" width="800" height="280" font-family="Arial, sans-serif">
+  <rect width="800" height="280" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="3"/>
+  <text x="400" y="42" text-anchor="middle" font-size="24" font-weight="bold" fill="#1e293b">Bonus "What If?" Puzzles!</text>
+
+  <!-- Left card: Exact k -->
+  <rect x="36" y="70" width="344" height="184" rx="16" fill="#fef3c7" stroke="#f59e0b" stroke-width="3"/>
+  <text x="208" y="102" text-anchor="middle" font-size="18" font-weight="bold" fill="#92400e">1. Flip EXACTLY k = 3 boxes?</text>
+  <rect x="74" y="122" width="200" height="68" rx="12" fill="none" stroke="#b45309" stroke-width="4" stroke-dasharray="8,4"/>
+  <rect x="84" y="130" width="52" height="52" rx="10" fill="#fca5a5" stroke="#ef4444" stroke-width="2.5"/>
+  <text x="110" y="164" text-anchor="middle" font-size="22" font-weight="bold" fill="#7f1d1d">2</text>
+  <rect x="148" y="130" width="52" height="52" rx="10" fill="#fcd34d" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="174" y="164" text-anchor="middle" font-size="22" font-weight="bold" fill="#78350f">1</text>
+  <rect x="212" y="130" width="52" height="52" rx="10" fill="#93c5fd" stroke="#3b82f6" stroke-width="2.5"/>
+  <text x="238" y="164" text-anchor="middle" font-size="22" font-weight="bold" fill="#1e3a8a">3</text>
+  <rect x="286" y="130" width="52" height="52" rx="10" fill="#c4b5fd" stroke="#8b5cf6" stroke-width="2.5"/>
+  <text x="312" y="164" text-anchor="middle" font-size="22" font-weight="bold" fill="#4c1d95">4</text>
+  <text x="208" y="226" text-anchor="middle" font-size="14" font-weight="bold" fill="#78350f">Can you still swap just 2 neighbors?</text>
+
+  <!-- Right card: Count swaps -->
+  <rect x="420" y="70" width="344" height="184" rx="16" fill="#ecfdf5" stroke="#10b981" stroke-width="3"/>
+  <text x="592" y="102" text-anchor="middle" font-size="18" font-weight="bold" fill="#065f46">2. Count the FEWEST flips?</text>
+  <rect x="478" y="130" width="52" height="52" rx="10" fill="#fca5a5" stroke="#ef4444" stroke-width="2.5"/>
+  <text x="504" y="164" text-anchor="middle" font-size="22" font-weight="bold" fill="#7f1d1d">3</text>
+  <rect x="546" y="130" width="52" height="52" rx="10" fill="#fcd34d" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="572" y="164" text-anchor="middle" font-size="22" font-weight="bold" fill="#78350f">1</text>
+  <path d="M 504 124 Q 538 96 572 124" fill="none" stroke="#059669" stroke-width="3"/>
+  <rect x="626" y="128" width="106" height="56" rx="12" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+  <text x="679" y="163" text-anchor="middle" font-size="18" font-weight="bold" fill="#065f46">Flips: ?</text>
+  <text x="592" y="226" text-anchor="middle" font-size="14" font-weight="bold" fill="#065f46">Count inversions faster than O(n&#xB2;)!</text>
+</svg>

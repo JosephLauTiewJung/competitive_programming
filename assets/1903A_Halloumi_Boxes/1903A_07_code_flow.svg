@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" width="800" height="240" font-family="Arial, sans-serif">
+  <rect width="800" height="240" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="3"/>
+  <text x="400" y="40" text-anchor="middle" font-size="24" font-weight="bold" fill="#1e293b">How the Code Works (3 Easy Steps!)</text>
+
+  <!-- Step 1: Read -->
+  <rect x="34" y="80" width="180" height="106" rx="16" fill="#fef3c7" stroke="#f59e0b" stroke-width="3"/>
+  <text x="124" y="114" text-anchor="middle" font-size="18" font-weight="bold" fill="#92400e">1. Read</text>
+  <text x="124" y="142" text-anchor="middle" font-size="15" fill="#78350f">n, k, and boxes</text>
+  <text x="124" y="166" text-anchor="middle" font-size="15" font-weight="bold" fill="#78350f">into vector a</text>
+
+  <!-- Arrow 1 -->
+  <line x1="214" y1="133" x2="262" y2="133" stroke="#334155" stroke-width="4"/>
+  <polygon points="258,123 276,133 258,143" fill="#334155"/>
+
+  <!-- Step 2: Check -->
+  <rect x="278" y="80" width="244" height="106" rx="16" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>
+  <text x="400" y="114" text-anchor="middle" font-size="18" font-weight="bold" fill="#075985">2. Check</text>
+  <text x="400" y="145" text-anchor="middle" font-size="16" font-weight="bold" fill="#0c4a6e">k &gt;= 2  OR</text>
+  <text x="400" y="169" text-anchor="middle" font-size="15" font-weight="bold" fill="#0c4a6e">is_sorted(a)?</text>
+
+  <!-- Branch arrows -->
+  <path d="M 522 114 L 585 114" fill="none" stroke="#16a34a" stroke-width="4"/>
+  <polygon points="582,104 600,114 582,124" fill="#16a34a"/>
+  <text x="556" y="102" text-anchor="middle" font-size="13" font-weight="bold" fill="#16a34a">true</text>
+
+  <path d="M 522 158 L 585 158" fill="none" stroke="#dc2626" stroke-width="4"/>
+  <polygon points="582,148 600,158 582,168" fill="#dc2626"/>
+  <text x="556" y="178" text-anchor="middle" font-size="13" font-weight="bold" fill="#dc2626">false</text>
+
+  <!-- Step 3: Output -->
+  <rect x="602" y="84" width="160" height="50" rx="25" fill="#bbf7d0" stroke="#16a34a" stroke-width="3"/>
+  <text x="682" y="116" text-anchor="middle" font-size="18" font-weight="bold" fill="#14532d">print YES!</text>
+
+  <rect x="602" y="142" width="160" height="50" rx="25" fill="#fecaca" stroke="#dc2626" stroke-width="3"/>
+  <text x="682" y="174" text-anchor="middle" font-size="18" font-weight="bold" fill="#7f1d1d">print NO!</text>
+</svg>
