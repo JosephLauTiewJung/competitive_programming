@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" font-family="Arial, sans-serif">
+  <rect width="800" height="300" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="3"/>
+  <text x="400" y="42" text-anchor="middle" font-size="24" font-weight="bold" fill="#1e293b">The Trip: Drive 0 &#x2192; m &#x2192; 0 Without Running Out!</text>
+  <text x="400" y="68" text-anchor="middle" font-size="15" fill="#475569">You can refill to FULL at every gas station (but there is NO station at m!)</text>
+
+  <!-- Road -->
+  <line x1="80" y1="165" x2="720" y2="165" stroke="#cbd5e1" stroke-width="14" stroke-linecap="round"/>
+  <line x1="80" y1="165" x2="720" y2="165" stroke="#64748b" stroke-width="2" stroke-dasharray="12 10"/>
+
+  <!-- Outbound arrow -->
+  <line x1="100" y1="112" x2="695" y2="112" stroke="#3b82f6" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="695,103 715,112 695,121" fill="#3b82f6"/>
+  <rect x="330" y="92" width="140" height="24" rx="12" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+  <text x="400" y="109" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e3a8a">Drive out (0 &#x2192; m)</text>
+
+  <!-- Return arrow -->
+  <line x1="700" y1="218" x2="105" y2="218" stroke="#16a34a" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="105,209 85,218 105,227" fill="#16a34a"/>
+  <rect x="330" y="210" width="140" height="24" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="400" y="227" text-anchor="middle" font-size="13" font-weight="bold" fill="#14532d">Drive back (m &#x2192; 0)</text>
+
+  <!-- Start (0) -->
+  <circle cx="80" cy="165" r="24" fill="#93c5fd" stroke="#2563eb" stroke-width="3"/>
+  <text x="80" y="171" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e3a8a">0</text>
+  <text x="80" y="256" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e3a8a">Start</text>
+
+  <!-- Gas Stations -->
+  <rect x="190" y="140" width="44" height="50" rx="10" fill="#fde68a" stroke="#f59e0b" stroke-width="3"/>
+  <text x="212" y="171" text-anchor="middle" font-size="15" font-weight="bold" fill="#78350f">a&#x2081;</text>
+  <text x="212" y="256" text-anchor="middle" font-size="12" font-weight="bold" fill="#92400e">Gas</text>
+
+  <rect x="330" y="140" width="44" height="50" rx="10" fill="#fde68a" stroke="#f59e0b" stroke-width="3"/>
+  <text x="352" y="171" text-anchor="middle" font-size="15" font-weight="bold" fill="#78350f">a&#x2082;</text>
+  <text x="352" y="256" text-anchor="middle" font-size="12" font-weight="bold" fill="#92400e">Gas</text>
+
+  <rect x="520" y="140" width="44" height="50" rx="10" fill="#fde68a" stroke="#f59e0b" stroke-width="3"/>
+  <text x="542" y="171" text-anchor="middle" font-size="15" font-weight="bold" fill="#78350f">a&#x2083;</text>
+  <text x="542" y="256" text-anchor="middle" font-size="12" font-weight="bold" fill="#92400e">Gas</text>
+
+  <!-- End (m) -->
+  <circle cx="720" cy="165" r="24" fill="#fca5a5" stroke="#dc2626" stroke-width="3"/>
+  <text x="720" y="171" text-anchor="middle" font-size="16" font-weight="bold" fill="#7f1d1d">m</text>
+  <text x="720" y="256" text-anchor="middle" font-size="13" font-weight="bold" fill="#991b1b">Turn around!</text>
+  <text x="720" y="274" text-anchor="middle" font-size="12" fill="#991b1b">(no gas here)</text>
+</svg>

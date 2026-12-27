@@ -18,20 +18,19 @@ competitive_programming_101/
 │   └── <ProblemID>_<ProblemName>/     # Diagrams & illustrations for the problem
 ├── solutions/
 │   └── <ProblemID>_<ProblemName>.md   # 8-section visual explanation guide
-├── codes/
-│   └── <Filename>.cpp                 # C++ solution code
+├── <Filename>.cpp                     # C++ solution code (in root folder)
 ├── README.md                          # Daily problem log, C++ cheat sheet & template
 └── AGENTS.md                          # Repo conventions (this file)
 ```
 
 ### Relative Link Rules
 Inside `solutions/<ProblemID>_<ProblemName>.md`:
-- Link code as: `../codes/<Filename>.cpp`
+- Link code as: `../<Filename>.cpp`
 - Link images as: `../assets/<ProblemID>_<ProblemName>/<image_file>`
 
 Inside root `README.md`:
 - Link guides as: `./solutions/<ProblemID>_<ProblemName>.md`
-- Link code as: `./codes/<Filename>.cpp`
+- Link code as: `./<Filename>.cpp`
 
 ## Mandatory Solution Format (`solutions/<ID>_<Name>.md`)
 
@@ -51,7 +50,7 @@ Every solution guide **must** follow these exact **8 sections** in order, and **
 - SVGs render crisply on GitHub and VS Code, never suffer from garbled text, and work reliably without external image model limits.
 - Pair diagrams with short ASCII/box step-throughs when helpful for small hand-worked examples.
 
-## Coding Conventions (`codes/*.cpp`)
+## Coding Conventions (`*.cpp`)
 
 - Language: **C++17** (compiled with `g++ -std=c++17 -O2`).
 - Use fast I/O in `main()`:
@@ -65,7 +64,7 @@ Every solution guide **must** follow these exact **8 sections** in order, and **
 
 ## Checklist When Adding a New Problem
 
-1. Save/verify the solution code in `codes/<Filename>.cpp`.
+1. Save/verify the solution code in `<Filename>.cpp` (root folder).
 2. Create diagrams for **all 8 sections** in `assets/<ProblemID>_<ProblemName>/`.
 3. Write the 8-section visual guide in `solutions/<ProblemID>_<ProblemName>.md`.
 4. Add a new row to the **Problem Log** table in root `README.md` linking both the guide and the code.

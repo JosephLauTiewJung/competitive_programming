@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" font-family="Arial, sans-serif">
+  <rect width="800" height="300" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="3"/>
+  <text x="400" y="42" text-anchor="middle" font-size="24" font-weight="bold" fill="#1e293b">Don't Get Tricked! 3 Classic Traps</text>
+
+  <!-- Trap 1 -->
+  <rect x="35" y="75" width="228" height="190" rx="16" fill="#fef2f2" stroke="#ef4444" stroke-width="3"/>
+  <text x="149" y="108" text-anchor="middle" font-size="17" font-weight="bold" fill="#991b1b">Trap 1: Start Gap</text>
+  <text x="149" y="140" text-anchor="middle" font-size="14" fill="#7f1d1d">Looping i = 1..n-1</text>
+  <text x="149" y="162" text-anchor="middle" font-size="14" fill="#7f1d1d">forgets 0 &#x2192; a&#x2080;!</text>
+  <rect x="55" y="185" width="188" height="60" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="149" y="210" text-anchor="middle" font-size="13" font-weight="bold" fill="#14532d">Fix: start with</text>
+  <text x="149" y="232" text-anchor="middle" font-size="14" font-weight="bold" fill="#14532d">max_dist = arr[0];</text>
+
+  <!-- Trap 2 -->
+  <rect x="286" y="75" width="228" height="190" rx="16" fill="#fffbeb" stroke="#f59e0b" stroke-width="3"/>
+  <text x="400" y="108" text-anchor="middle" font-size="17" font-weight="bold" fill="#92400e">Trap 2: Only 1 Station</text>
+  <text x="400" y="140" text-anchor="middle" font-size="14" fill="#78350f">Returning just arr[0]</text>
+  <text x="400" y="162" text-anchor="middle" font-size="14" fill="#78350f">skips the turn at m!</text>
+  <rect x="306" y="185" width="188" height="60" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="400" y="210" text-anchor="middle" font-size="13" font-weight="bold" fill="#14532d">Fix: no special if!</text>
+  <text x="400" y="232" text-anchor="middle" font-size="13" font-weight="bold" fill="#14532d">Check 2*(m - arr[0]) too</text>
+
+  <!-- Trap 3 -->
+  <rect x="537" y="75" width="228" height="190" rx="16" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="3"/>
+  <text x="651" y="108" text-anchor="middle" font-size="17" font-weight="bold" fill="#5b21b6">Trap 3: No Gas at m</text>
+  <text x="651" y="140" text-anchor="middle" font-size="14" fill="#4c1d95">You can't refill at m,</text>
+  <text x="651" y="162" text-anchor="middle" font-size="14" fill="#4c1d95">so you go back too!</text>
+  <rect x="557" y="185" width="188" height="60" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="651" y="210" text-anchor="middle" font-size="13" font-weight="bold" fill="#14532d">Fix: multiply last gap</text>
+  <text x="651" y="232" text-anchor="middle" font-size="14" font-weight="bold" fill="#14532d">by 2!</text>
+</svg>

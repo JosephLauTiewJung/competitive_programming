@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" font-family="Arial, sans-serif">
+  <rect width="800" height="300" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="3"/>
+  <text x="400" y="42" text-anchor="middle" font-size="24" font-weight="bold" fill="#1e293b">Why the Biggest Gap Always Works</text>
+
+  <!-- Two boxes explaining Necessary & Sufficient -->
+  <rect x="40" y="72" width="340" height="145" rx="16" fill="#eff6ff" stroke="#3b82f6" stroke-width="3"/>
+  <text x="210" y="106" text-anchor="middle" font-size="18" font-weight="bold" fill="#1e3a8a">Can't Be Smaller!</text>
+  <text x="210" y="138" text-anchor="middle" font-size="15" fill="#1e40af">Suppose the biggest gap is G.</text>
+  <text x="210" y="164" text-anchor="middle" font-size="15" fill="#1e40af">With tank &lt; G, your car runs dry</text>
+  <text x="210" y="190" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e3a8a">before reaching the next refill!</text>
+
+  <rect x="420" y="72" width="340" height="145" rx="16" fill="#f0fdf4" stroke="#16a34a" stroke-width="3"/>
+  <text x="590" y="106" text-anchor="middle" font-size="18" font-weight="bold" fill="#14532d">Always Enough!</text>
+  <text x="590" y="138" text-anchor="middle" font-size="15" fill="#166534">Refill to FULL at every station.</text>
+  <text x="590" y="164" text-anchor="middle" font-size="15" fill="#166534">With tank = G, every gap is &#x2264; G,</text>
+  <text x="590" y="190" text-anchor="middle" font-size="15" font-weight="bold" fill="#14532d">so you NEVER run out of gas!</text>
+
+  <!-- Bottom formula pill -->
+  <rect x="75" y="236" width="650" height="44" rx="14" fill="#fef3c7" stroke="#f59e0b" stroke-width="3"/>
+  <text x="400" y="264" text-anchor="middle" font-size="16" font-weight="bold" fill="#78350f">Answer = max( a&#x2080;,  a&#x1D62; &#x2212; a&#x1D62;&#x208B;&#x2081; for each i,  2 &#xD7; (m &#x2212; a&#x2099;&#x208B;&#x2081;) )</text>
+</svg>

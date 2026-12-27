@@ -3,7 +3,7 @@
 - **Problem:** [Codeforces 1903A — Halloumi Boxes](https://codeforces.com/problemset/problem/1903/A)
 - **Difficulty:** 800
 - **Topics:** Greedy, Sortings
-- **Code:** [`A_Halloumi_Boxes.cpp`](../codes/A_Halloumi_Boxes.cpp)
+- **Code:** [`A_Halloumi_Boxes.cpp`](../A_Halloumi_Boxes.cpp)
 
 ---
 

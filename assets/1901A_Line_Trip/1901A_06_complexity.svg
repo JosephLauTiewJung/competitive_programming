@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" width="800" height="280" font-family="Arial, sans-serif">
+  <rect width="800" height="280" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="3"/>
+  <text x="400" y="42" text-anchor="middle" font-size="24" font-weight="bold" fill="#1e293b">How Fast &amp; How Much Memory?</text>
+
+  <!-- Time card -->
+  <rect x="50" y="75" width="325" height="165" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+  <text x="212" y="115" text-anchor="middle" font-size="22" font-weight="bold" fill="#1e3a8a">Time: O(n)</text>
+  <text x="212" y="150" text-anchor="middle" font-size="15" fill="#1e40af">One quick walk past the</text>
+  <text x="212" y="174" text-anchor="middle" font-size="15" fill="#1e40af">n gas stations per test case.</text>
+  <text x="212" y="210" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e3a8a">Total: O(t &#xD7; n) — super fast!</text>
+
+  <!-- Space card -->
+  <rect x="425" y="75" width="325" height="165" rx="18" fill="#ccfbf1" stroke="#0d9488" stroke-width="3"/>
+  <text x="587" y="115" text-anchor="middle" font-size="22" font-weight="bold" fill="#115e59">Space: O(n)</text>
+  <text x="587" y="150" text-anchor="middle" font-size="15" fill="#0f766e">One simple list storing</text>
+  <text x="587" y="174" text-anchor="middle" font-size="15" fill="#0f766e">the n station positions.</text>
+  <text x="587" y="210" text-anchor="middle" font-size="13" font-weight="bold" fill="#115e59">(Can even be O(1) without a vector!)</text>
+</svg>

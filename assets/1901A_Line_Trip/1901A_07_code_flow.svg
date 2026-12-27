@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" width="800" height="280" font-family="Arial, sans-serif">
+  <rect width="800" height="280" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="3"/>
+  <text x="400" y="42" text-anchor="middle" font-size="24" font-weight="bold" fill="#1e293b">How the Code Works: 3 Easy Steps</text>
+
+  <!-- Step 1 -->
+  <rect x="35" y="80" width="215" height="150" rx="16" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+  <text x="142" y="115" text-anchor="middle" font-size="18" font-weight="bold" fill="#1e3a8a">Step 1: Start</text>
+  <text x="142" y="152" text-anchor="middle" font-size="15" fill="#1e40af">Check 0 &#x2192; arr[0]</text>
+  <rect x="55" y="172" width="175" height="36" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="2"/>
+  <text x="142" y="195" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e3a8a">max_d = arr[0]</text>
+
+  <!-- Arrow 1 -->
+  <line x1="255" y1="155" x2="282" y2="155" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="280,146 293,155 280,164" fill="#334155"/>
+
+  <!-- Step 2 -->
+  <rect x="295" y="80" width="215" height="150" rx="16" fill="#fde68a" stroke="#f59e0b" stroke-width="3"/>
+  <text x="402" y="115" text-anchor="middle" font-size="18" font-weight="bold" fill="#78350f">Step 2: Middle</text>
+  <text x="402" y="152" text-anchor="middle" font-size="15" fill="#92400e">Check each pair</text>
+  <rect x="315" y="172" width="175" height="36" rx="8" fill="#ffffff" stroke="#fcd34d" stroke-width="2"/>
+  <text x="402" y="195" text-anchor="middle" font-size="13" font-weight="bold" fill="#78350f">arr[i] - arr[i-1]</text>
+
+  <!-- Arrow 2 -->
+  <line x1="515" y1="155" x2="542" y2="155" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="540,146 553,155 540,164" fill="#334155"/>
+
+  <!-- Step 3 -->
+  <rect x="555" y="80" width="210" height="150" rx="16" fill="#bbf7d0" stroke="#16a34a" stroke-width="3"/>
+  <text x="660" y="115" text-anchor="middle" font-size="18" font-weight="bold" fill="#14532d">Step 3: Turn</text>
+  <text x="660" y="152" text-anchor="middle" font-size="15" fill="#166534">Last station &#x2192; m &#x2192; back</text>
+  <rect x="575" y="172" width="170" height="36" rx="8" fill="#ffffff" stroke="#86efac" stroke-width="2"/>
+  <text x="660" y="195" text-anchor="middle" font-size="13" font-weight="bold" fill="#14532d">2 * (m - arr[n-1])</text>
+</svg>

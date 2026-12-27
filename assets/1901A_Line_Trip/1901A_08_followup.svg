@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" width="800" height="280" font-family="Arial, sans-serif">
+  <rect width="800" height="280" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="3"/>
+  <text x="400" y="42" text-anchor="middle" font-size="24" font-weight="bold" fill="#1e293b">Bonus "What If?" Brain Teasers</text>
+
+  <!-- Card 1 -->
+  <rect x="45" y="75" width="335" height="165" rx="16" fill="#ede9fe" stroke="#8b5cf6" stroke-width="3"/>
+  <text x="212" y="110" text-anchor="middle" font-size="18" font-weight="bold" fill="#5b21b6">What If Gas IS at m?</text>
+  <text x="212" y="148" text-anchor="middle" font-size="15" fill="#4c1d95">Then you can refill before</text>
+  <text x="212" y="172" text-anchor="middle" font-size="15" fill="#4c1d95">driving back from m!</text>
+  <text x="212" y="210" text-anchor="middle" font-size="14" font-weight="bold" fill="#5b21b6">Hint: Do you still need &#xD7;2?</text>
+
+  <!-- Card 2 -->
+  <rect x="420" y="75" width="335" height="165" rx="16" fill="#fef3c7" stroke="#f59e0b" stroke-width="3"/>
+  <text x="587" y="110" text-anchor="middle" font-size="18" font-weight="bold" fill="#92400e">What If Stations Aren't Sorted?</text>
+  <text x="587" y="148" text-anchor="middle" font-size="15" fill="#78350f">Suppose the input gave them</text>
+  <text x="587" y="172" text-anchor="middle" font-size="15" fill="#78350f">out of order, like [5, 1, 2]!</text>
+  <text x="587" y="210" text-anchor="middle" font-size="14" font-weight="bold" fill="#92400e">Hint: sort(...) before checking gaps!</text>
+</svg>

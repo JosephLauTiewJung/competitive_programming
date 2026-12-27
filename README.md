@@ -21,7 +21,8 @@ No gatekeeping, no scary jargon — just learning one problem at a time.
 
 | Day | Date | Problem | Difficulty | Topics | Solution Guide | Code |
 | --- | ---- | ------- | ---------- | ------ | -------------- | ---- |
-| 1 | 2026-12-26 | [1903A — Halloumi Boxes](https://codeforces.com/problemset/problem/1903/A) | 800 | Greedy, Sortings | [Read Guide](./solutions/1903A_Halloumi_Boxes.md) | [`A_Halloumi_Boxes.cpp`](./codes/A_Halloumi_Boxes.cpp) |
+| 1 | 2026-12-26 | [1903A — Halloumi Boxes](https://codeforces.com/problemset/problem/1903/A) | 800 | Greedy, Sortings | [Read Guide](./solutions/1903A_Halloumi_Boxes.md) | [`A_Halloumi_Boxes.cpp`](./A_Halloumi_Boxes.cpp) |
+| 2 | 2026-12-27 | [1901A — Line Trip](https://codeforces.com/problemset/problem/1901/A) | 800 | Greedy, Math | [Read Guide](./solutions/1901A_Line_Trip.md) | [`A_Line_Trip.cpp`](./A_Line_Trip.cpp) |
 
 ---
 
@@ -30,11 +31,13 @@ No gatekeeping, no scary jargon — just learning one problem at a time.
 ```text
 competitive_programming_101/
 ├── assets/                            # Diagrams & illustrations (grouped by problem)
+│   ├── 1901A_Line_Trip/
 │   └── 1903A_Halloumi_Boxes/
 ├── solutions/                         # 8-section visual explanations
+│   ├── 1901A_Line_Trip.md
 │   └── 1903A_Halloumi_Boxes.md
-├── codes/                             # C++ solution source files
-│   └── A_Halloumi_Boxes.cpp
+├── A_Halloumi_Boxes.cpp               # C++ solution source files (in root folder)
+├── A_Line_Trip.cpp
 └── README.md                          # Daily problem log & C++ cheat sheet
 ```
 
@@ -62,13 +65,13 @@ You'll just need `g++` installed (on Windows, **MSYS2** is a great option). Then
 
 **Mac / Linux / Git Bash:**
 ```bash
-g++ -std=c++17 -O2 codes/A_Halloumi_Boxes.cpp -o solution
+g++ -std=c++17 -O2 A_Halloumi_Boxes.cpp -o solution
 ./solution
 ```
 
 **Windows (PowerShell):**
 ```powershell
-g++ -std=c++17 -O2 codes/A_Halloumi_Boxes.cpp -o solution.exe
+g++ -std=c++17 -O2 A_Halloumi_Boxes.cpp -o solution.exe
 .\solution.exe
 ```
 
@@ -79,7 +82,7 @@ g++ -std=c++17 -O2 codes/A_Halloumi_Boxes.cpp -o solution.exe
 ## ✍️ Template for Future Days
 
 When you solve a new problem:
-1. Put your C++ file in `codes/<Filename>.cpp`.
+1. Put your C++ file in the root folder as `<Filename>.cpp`.
 2. Put any diagrams/images in `assets/<ID>_<Name>/`.
 3. Write the guide in `solutions/<ID>_<Name>.md` using the template below, and add a row to the **Problem Log** above:
 
@@ -89,7 +92,7 @@ When you solve a new problem:
 - **Problem:** [Codeforces <Problem ID> — <Problem Name>](https://codeforces.com/problemset/problem/...)
 - **Difficulty:** ...
 - **Topics:** ...
-- **Code:** [`<Filename>.cpp`](../codes/<Filename>.cpp)
+- **Code:** [`<Filename>.cpp`](../<Filename>.cpp)
 
 ## 1. Problem Restatement
 (2–3 lines: goal, input/output, and key constraints in plain English.)
